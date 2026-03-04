@@ -1,0 +1,93 @@
+.payroll-page {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.payroll-container {
+    margin-top: 3rem;
+}
+
+.payroll-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.payroll-table th {
+    padding: 1.5rem;
+    text-align: left;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.payroll-table td {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--card-border);
+    font-size: 1rem;
+}
+
+.payroll-table tr:hover td {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.tech-name {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.total-time {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.status-pill {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.status-pill.active {
+    background: var(--primary-glow);
+    color: var(--primary);
+    border: 1px solid rgba(14, 165, 233, 0.2);
+}
+
+.payroll-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.summary-card {
+    padding: 2rem;
+    text-align: center;
+}
+
+.summary-card .label {
+    display: block;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.summary-card .value {
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.no-data {
+    text-align: center;
+    padding: 5rem !important;
+    color: var(--text-secondary);
+}
